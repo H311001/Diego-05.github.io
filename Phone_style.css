@@ -1,0 +1,81 @@
+body {
+    color: white; 
+    background-color: black; 
+    background-image: url("nightsky.jpg"); 
+    background-size: cover;
+    font-family: Cambria, Times, 'Times New Roman', serif;    
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 50px;     
+    align-items: center;          
+    justify-content: center;   
+    min-height: 100vh;         
+}
+
+.PhoneHolder {
+    position: relative;
+    display: inline-block;
+}
+
+.Phone {
+    white-space: nowrap;       
+    line-height: 1.2;          
+    letter-spacing: 2px;       
+}
+
+
+/* Unclicked app color (replaces default browser blue) */
+.App:link {
+    color: blue;
+}
+
+.App2:link {
+    color: yellow;
+}
+
+.App3:link {
+    color: rgb(38, 226, 21);
+}
+
+.App4:link {
+    color: rgb(216, 99, 118);
+}
+
+/* Clicked/visited app color (replaces default browser purple) */
+.App:visited {
+    color: red;
+}
+
+.App2:visited {
+    color: red;
+}
+
+.App3:visited {
+    color: red;
+}
+
+.App4:visited {
+    color: red;
+}
+
+/* Hover effect when your mouse moves over an app */
+.App:hover {
+    transform: scale(1.08);
+    color: white;
+}
+
+.App2:hover {
+    transform: scale(1.08);
+    color: white;
+}
+
+.App3:hover {
+    transform: scale(1.08);
+    color: white;
+}
+
+.App4:hover {
+    transform: scale(1.08);
+    color: white;
+}
